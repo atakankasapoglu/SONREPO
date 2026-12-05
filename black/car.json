@@ -1,0 +1,6 @@
+{
+  "name": "BLACK LiON",
+  "number": 34,
+  "look": { "body": "formula", "color": "#d7263d", "accent": "#f4f4f4", "pattern": "chevron" },
+  "setup": { "wing": 7, "gearing": 4.2, "boost": "hybrid", "batteryKJ": 740, "tyres": "medium", "body": "standard" }
+}
